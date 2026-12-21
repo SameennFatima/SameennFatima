@@ -1,91 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" role="img" aria-label="Sameen Fatima, data science and applied AI">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#2A1245"/><stop offset=".55" stop-color="#4A2072"/><stop offset="1" stop-color="#7A2D6E"/>
+  </linearGradient>
+  <linearGradient id="line" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#FF7FA5"/><stop offset="1" stop-color="#C9B3FF"/>
+  </linearGradient>
+  <radialGradient id="rose"><stop offset="0" stop-color="#FF7FA5" stop-opacity=".45"/><stop offset="1" stop-color="#FF7FA5" stop-opacity="0"/></radialGradient>
+  <radialGradient id="lilac"><stop offset="0" stop-color="#9B7BE8" stop-opacity=".55"/><stop offset="1" stop-color="#9B7BE8" stop-opacity="0"/></radialGradient>
+  <pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.4" fill="#FFFFFF" opacity=".12"/></pattern>
+  <clipPath id="card"><rect width="1200" height="360" rx="28"/></clipPath>
+</defs>
+<style>
+  text{font-family:'Segoe UI',Helvetica,Arial,sans-serif;text-anchor:middle}
+  .p{animation:pulse 3s ease-in-out infinite}
+  .d{animation-delay:1.5s}
+  @keyframes pulse{50%{opacity:.35}}
+  @media (prefers-reduced-motion:reduce){.p{animation:none}}
+</style>
 
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300">
-  <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#302832"/>
-      <stop offset="55%" stop-color="#403342"/>
-      <stop offset="100%" stop-color="#554452"/>
-    </linearGradient>
+<g clip-path="url(#card)">
+  <rect width="1200" height="360" fill="url(#bg)"/>
+  <rect width="1200" height="360" fill="url(#dots)"/>
+  <circle cx="120" cy="40" r="260" fill="url(#lilac)"/>
+  <circle cx="1080" cy="320" r="280" fill="url(#rose)"/>
 
-    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#A98298"/>
-      <stop offset="55%" stop-color="#D5B8C8"/>
-      <stop offset="100%" stop-color="#F6EFF2"/>
-    </linearGradient>
-
-    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
-      <path d="M32 0H0V32" fill="none" stroke="#F6EFF2" stroke-opacity=".07" stroke-width="1"/>
-    </pattern>
-
-    <radialGradient id="glow">
-      <stop offset="0%" stop-color="#A98298" stop-opacity=".2"/>
-      <stop offset="100%" stop-color="#A98298" stop-opacity="0"/>
-    </radialGradient>
-  </defs>
-
-  <!-- Background -->
-  <rect width="1200" height="300" rx="22" fill="url(#bg)"/>
-  <rect width="1200" height="300" rx="22" fill="url(#grid)"/>
-
-  <!-- Soft decorative glow -->
-  <circle cx="1000" cy="145" r="170" fill="url(#glow)"/>
-
-  <!-- Circular data network -->
-  <circle cx="1000" cy="145" r="112" fill="none" stroke="#D5B8C8" stroke-opacity=".2"/>
-  <circle cx="1000" cy="145" r="78" fill="none" stroke="#A98298" stroke-opacity=".55"/>
-  <circle cx="1000" cy="145" r="42" fill="none" stroke="#F6EFF2" stroke-opacity=".35"/>
-
-  <!-- Network connections -->
-  <g stroke="url(#accent)" stroke-width="2" fill="none" opacity=".85">
-    <path d="M875 75L950 110L1030 60L1110 110L1070 205L960 220L875 75"/>
-    <path d="M950 110L960 220M1030 60L1070 205M1110 110L960 220"/>
+  <g stroke="#C9B3FF" stroke-opacity=".45" stroke-width="1.5" fill="none">
+    <path d="M55 90L140 60L225 120L165 190L70 215L55 90L165 190M140 60L165 190L255 250L70 215"/>
+    <path d="M1145 90L1060 60L975 120L1035 190L1130 215L1145 90L1035 190M1060 60L1035 190L945 250L1130 215"/>
+  </g>
+  <g fill="#C9B3FF">
+    <circle cx="55" cy="90" r="6"/><circle cx="225" cy="120" r="5"/><circle cx="70" cy="215" r="7"/>
+    <circle cx="1145" cy="90" r="6"/><circle cx="975" cy="120" r="5"/><circle cx="1130" cy="215" r="7"/>
+  </g>
+  <g fill="#FF7FA5">
+    <circle class="p" cx="140" cy="60" r="8"/><circle class="p d" cx="165" cy="190" r="10"/><circle class="p" cx="255" cy="250" r="5"/>
+    <circle class="p d" cx="1060" cy="60" r="8"/><circle class="p" cx="1035" cy="190" r="10"/><circle class="p d" cx="945" cy="250" r="5"/>
   </g>
 
-  <!-- Network nodes -->
-  <g fill="#D5B8C8">
-    <circle cx="875" cy="75" r="5"/>
-    <circle cx="950" cy="110" r="5"/>
-    <circle cx="1030" cy="60" r="5"/>
-    <circle cx="1110" cy="110" r="5"/>
-    <circle cx="1070" cy="205" r="5"/>
-    <circle cx="960" cy="220" r="5"/>
-  </g>
+  <path d="M0 300C200 250 380 350 600 310S1000 260 1200 305V360H0Z" fill="#E4527E" opacity=".35"/>
+  <path d="M0 325C220 370 420 280 640 325S1010 365 1200 320V360H0Z" fill="#9B7BE8" opacity=".45"/>
+</g>
 
-  <!-- Decorative details -->
-  <circle cx="815" cy="225" r="3" fill="#D5B8C8" opacity=".5"/>
-  <circle cx="1145" cy="55" r="3" fill="#F6EFF2" opacity=".5"/>
-  <circle cx="835" cy="105" r="2" fill="#A98298"/>
-
-  <!-- Heading -->
-  <text x="76" y="92"
-        fill="#D5B8C8"
-        font-family="Arial, Helvetica, sans-serif"
-        font-size="15"
-        font-weight="600"
-        letter-spacing="5">
-    DATA SCIENCE / APPLIED AI
-  </text>
-
-  <!-- Name -->
-  <text x="72" y="177"
-        fill="#F6EFF2"
-        font-family="Arial, Helvetica, sans-serif"
-        font-size="76"
-        font-weight="900"
-        font-style="normal"
-        letter-spacing="-2">
-    Sameen Fatima
-  </text>
-
-  <!-- Accent line -->
-  <rect x="76" y="204" width="82" height="4" rx="2" fill="url(#accent)"/>
-
-  <!-- Tagline -->
-  <text x="76" y="245"
-        fill="#E7D8E1"
-        font-family="Arial, Helvetica, sans-serif"
-        font-size="18"
-        letter-spacing=".3">
-    Turning data into ideas, and ideas into impact.
-  </text>
+<text x="600" y="140" font-size="72" font-weight="800" fill="#FFFFFF">Sameen Fatima</text>
+<rect x="540" y="164" width="120" height="5" rx="2.5" fill="url(#line)"/>
+<text x="600" y="213" font-size="27" font-weight="600" fill="#FFB3C9">Data Science ✦ Artificial Intelligence (AI) ✦ Machine Learning</text>
+<text x="600" y="255" font-size="20" fill="#EFE6FA">Turning data into ideas, and ideas into impact.</text>
 </svg>
