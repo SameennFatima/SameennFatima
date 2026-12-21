@@ -1,124 +1,66 @@
 
+<!-- ==================== HERO ==================== -->
+
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:173F46,45:397C78,100:C8DCCB&height=210&section=header&text=Sameen%20Fatima&fontSize=50&fontColor=ffffff&fontAlignY=38&animation=fadeIn" width="100%" />
-
-<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=500&size=19&duration=3000&pause=1000&color=397C78&center=true&vCenter=true&width=700&lines=Data+Science+Graduate;AI+%26+Machine+Learning+Enthusiast;Turning+Ideas+Into+Practical+Applications;Exploring+Software+%26+Backend+Development" alt="Typing SVG" />
+<img src="./assets/profile-banner.svg" width="100%" alt="Sameen Fatima - Data Science and Applied AI"/>
 
 <br/>
 
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=900&color=55C9E8&center=true&vCenter=true&width=750&lines=Turning+data+into+meaningful+solutions+%F0%9F%93%8A;Building+AI+applications+beyond+the+notebook+%F0%9F%A4%96;Exploring+software%2C+data+and+intelligent+systems+%E2%9C%A8;Understand+%E2%86%92+Build+%E2%86%92+Improve+%F0%9F%9A%80" alt="Typing SVG"/>
+
+<br/><br/>
+
 <a href="https://sameennfatima.github.io/sameenfatima.github.io/">
-<img src="https://img.shields.io/badge/Portfolio-285C5A?style=for-the-badge&logo=googlechrome&logoColor=white"/>
+<img src="https://img.shields.io/badge/PORTFOLIO-24365B?style=for-the-badge&logo=googlechrome&logoColor=55C9E8"/>
 </a>
 <a href="https://www.linkedin.com/in/sameen-fatima-37ab68292">
-<img src="https://img.shields.io/badge/LinkedIn-477F78?style=for-the-badge&logo=linkedin&logoColor=white"/>
+<img src="https://img.shields.io/badge/LINKEDIN-24365B?style=for-the-badge&logo=linkedin&logoColor=55C9E8"/>
 </a>
 <a href="mailto:fatimasameen2022@gmail.com">
-<img src="https://img.shields.io/badge/Email-C39A61?style=for-the-badge&logo=gmail&logoColor=white"/>
+<img src="https://img.shields.io/badge/EMAIL-24365B?style=for-the-badge&logo=gmail&logoColor=55E0C0"/>
+</a>
+<a href="https://github.com/SameennFatima">
+<img src="https://komarev.com/ghpvc/?username=SameennFatima&style=for-the-badge&color=397C91&label=PROFILE+VIEWS"/>
 </a>
 
 </div>
 
 ---
 
-## 🌿 About Me
+## 🌌 About Me
 
-> "I enjoy turning ideas into practical applications — where data, AI, and software come together to solve real problems."
+> "I enjoy taking an idea, exploring the technology behind it, and turning it into something practical."
 
-Hey there! I'm **Sameen** 👋 — a Computer Science graduate specializing in Data Science from **NED University of Engineering & Technology**.
+Hey! I'm **Sameen** 👋 — a Computer Science graduate specializing in Data Science from **NED University of Engineering & Technology**.
 
-I enjoy exploring the journey from raw data to working applications — experimenting with machine learning, building AI-powered tools, and creating solutions that go beyond a notebook.
+My interests span Machine Learning, AI, data engineering, and software development. I enjoy working through the complete process: understanding a problem, exploring the data, building a solution, and making it useful beyond an experiment.
 
-I'm also expanding my software development skills and exploring how to build complete applications, from the backend to the user-facing experience.
-
-| | A little about me |
-|---|---|
-| 🎓 **Background** | Computer Science · Data Science · NED University |
-| 🧩 **I enjoy building** | AI applications, ML models, data pipelines & practical tools |
-| 🔭 **Currently exploring** | JavaScript · Node.js · Backend Development |
-| 💡 **My approach** | Understand → Build → Test → Improve |
-| ⚡ **My mindset** | Learn by building, improve with every project |
-
----
-
-## 🚀 Featured Projects
-
-A few projects that reflect what I enjoy working on — from deep learning and algorithms to data engineering and AI.
+I'm currently strengthening my software development foundations, particularly JavaScript and Node.js, while continuing to explore AI and data-driven applications.
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### 🌱 01 · LeafGuard
+🎓 **Background**
 
-**Can deep learning help identify plant diseases?**
+Computer Science · Data Science  
+NED University
 
-A plant disease classification application using a custom CNN model to recognize 38+ disease classes, with approximately 92–93% accuracy.
+🧩 **I enjoy building**
 
-Includes an interactive Streamlit interface that makes predictions accessible beyond the training environment.
-
-<a href="https://github.com/SameennFatima/LeafGuard-DeepLearningProject">
-<img src="https://img.shields.io/badge/Explore_Project-397C78?style=flat-square&logo=github&logoColor=white"/>
-</a>
-
-<br/><br/>
-
-`Python` `CNN` `TensorFlow` `Streamlit`
+Practical ML applications, AI-powered tools, data pipelines & useful interfaces.
 
 </td>
 <td width="50%" valign="top">
 
-### 🗺️ 02 · NED Route Optimizer
+🔭 **Currently exploring**
 
-**Finding smarter routes across Karachi.**
+JavaScript · Node.js · Backend Development
 
-An interactive application comparing Dijkstra's algorithm and A* search for route optimization.
+💡 **My approach**
 
-Visualizes routes on a Karachi map and calculates distances to make algorithmic differences easier to explore.
-
-<a href="https://github.com/SameennFatima/NED-Route-Optimizer">
-<img src="https://img.shields.io/badge/Explore_Project-477F78?style=flat-square&logo=github&logoColor=white"/>
-</a>
-
-<br/><br/>
-
-`Python` `Dijkstra` `A*` `Streamlit`
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 🏗️ 03 · Unified Data Warehouse & BI
-
-**From millions of records to business insights.**
-
-An end-to-end data warehouse integrating CRM and ERP data, processing 29M+ raw sales records through Medallion Architecture, ETL workflows, predictive analytics, and Power BI dashboards.
-
-<a href="https://github.com/SameennFatima/Unified-Data-Warehouse-and-BI-System-for-Integrated-CRM-ERP-Analytics">
-<img src="https://img.shields.io/badge/Explore_Project-C39A61?style=flat-square&logo=github&logoColor=white"/>
-</a>
-
-<br/><br/>
-
-`SQL` `ETL` `Data Warehousing` `Power BI`
-
-</td>
-<td width="50%" valign="top">
-
-### 🤖 04 · EduAI
-
-**Exploring how AI can support education.**
-
-An educational platform featuring AI-powered lesson planning, quizzes, student performance insights, and a RAG-based chatbot using ChromaDB and LLMs.
-
-Includes separate dashboards and an MLOps workflow.
-
-**🔒 Private project — repository not publicly available.**
-
-<br/><br/>
-
-`Python` `RAG` `ChromaDB` `LLMs` `MLOps`
+Understand → Build → Test → Improve
 
 </td>
 </tr>
@@ -126,77 +68,162 @@ Includes separate dashboards and an MLOps workflow.
 
 ---
 
-## 🛠️ Toolbox
+## 🚀 Featured Projects
 
-Technologies I've worked with and continue to explore.
+<div align="center">
 
-**🤖 AI & Machine Learning**
+### A few problems I've enjoyed solving
 
-<p>
-<img src="https://img.shields.io/badge/Python-285C5A?style=flat-square&logo=python&logoColor=white"/>
-<img src="https://img.shields.io/badge/TensorFlow-397C78?style=flat-square&logo=tensorflow&logoColor=white"/>
-<img src="https://img.shields.io/badge/PyTorch-477F78?style=flat-square&logo=pytorch&logoColor=white"/>
-<img src="https://img.shields.io/badge/scikit--learn-63958A?style=flat-square&logo=scikitlearn&logoColor=white"/>
-<img src="https://img.shields.io/badge/OpenAI_API-C39A61?style=flat-square&logo=openai&logoColor=white"/>
-<img src="https://img.shields.io/badge/FAISS-285C5A?style=flat-square"/>
-<img src="https://img.shields.io/badge/Milvus-397C78?style=flat-square"/>
+</div>
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+<h3>🌿 01 · LeafGuard</h3>
+
+<img src="https://img.shields.io/badge/DEEP_LEARNING-7C6CF0?style=flat-square"/>
+<img src="https://img.shields.io/badge/38%2B_CLASSES-267D8A?style=flat-square"/>
+
+**Plant disease detection with deep learning.**
+
+A custom CNN model trained to classify plant diseases across 38+ classes, achieving approximately 92–93% accuracy.
+
+Includes an interactive Streamlit application to make predictions accessible beyond a notebook.
+
+<a href="https://github.com/SameennFatima/LeafGuard-DeepLearningProject">
+<strong>Explore project ↗</strong>
+</a>
+
+<br/><br/>
+
+</td>
+<td width="50%" valign="top">
+
+<h3>🗺️ 02 · NED Route Optimizer</h3>
+
+<img src="https://img.shields.io/badge/ALGORITHMS-397C91?style=flat-square"/>
+<img src="https://img.shields.io/badge/KARACHI_MAP-267D8A?style=flat-square"/>
+
+**Comparing algorithms for smarter routes.**
+
+An interactive route optimization application comparing Dijkstra's algorithm and A* search to calculate and visualize routes across Karachi.
+
+<a href="https://github.com/SameennFatima/NED-Route-Optimizer">
+<strong>Explore project ↗</strong>
+</a>
+
+<br/><br/>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<h3>🏗️ 03 · Unified Data Warehouse & BI</h3>
+
+<img src="https://img.shields.io/badge/DATA_ENGINEERING-7C6CF0?style=flat-square"/>
+<img src="https://img.shields.io/badge/29M%2B_RECORDS-267D8A?style=flat-square"/>
+
+**From raw business data to useful insights.**
+
+An end-to-end CRM and ERP analytics solution processing 29M+ raw sales records through ETL workflows and Medallion Architecture, with predictive analytics and Power BI dashboards.
+
+<a href="https://github.com/SameennFatima/Unified-Data-Warehouse-and-BI-System-for-Integrated-CRM-ERP-Analytics">
+<strong>Explore project ↗</strong>
+</a>
+
+<br/><br/>
+
+</td>
+<td width="50%" valign="top">
+
+<h3>🤖 04 · EduAI</h3>
+
+<img src="https://img.shields.io/badge/GENERATIVE_AI-397C91?style=flat-square"/>
+<img src="https://img.shields.io/badge/PRIVATE_PROJECT-6B7280?style=flat-square"/>
+
+**Exploring AI-powered education.**
+
+An educational platform with AI-generated lesson plans, quizzes, student performance analysis, and a RAG-based chatbot using ChromaDB and LLMs.
+
+Includes separate dashboards and an ML workflow.
+
+*Private project — repository not publicly available.*
+
+<br/><br/>
+
+</td>
+</tr>
+</table>
+
+---
+
+## 🧰 Technologies & Tools
+
+The technologies I've worked with and continue to explore.
+
+### Languages & Development
+
+<p align="center">
+<img src="https://skillicons.dev/icons?i=python,js,react,nodejs,cpp,c,r,git,github,vscode&perline=5" alt="Programming and development technology logos"/>
 </p>
 
-**📊 Data & Analytics**
+### AI, Machine Learning & Data
 
-<p>
-<img src="https://img.shields.io/badge/SQL-285C5A?style=flat-square&logo=postgresql&logoColor=white"/>
-<img src="https://img.shields.io/badge/Pandas-397C78?style=flat-square&logo=pandas&logoColor=white"/>
-<img src="https://img.shields.io/badge/NumPy-477F78?style=flat-square&logo=numpy&logoColor=white"/>
-<img src="https://img.shields.io/badge/Power_BI-C39A61?style=flat-square&logo=powerbi&logoColor=white"/>
-<img src="https://img.shields.io/badge/R-63958A?style=flat-square&logo=r&logoColor=white"/>
+<p align="center">
+<img src="https://img.shields.io/badge/TensorFlow-FF8F00?style=for-the-badge&logo=tensorflow&logoColor=white"/>
+<img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white"/>
+<img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white"/>
+<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
+<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
+<img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white"/>
+<img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black"/>
+<img src="https://img.shields.io/badge/OpenAI_API-412991?style=for-the-badge&logo=openai&logoColor=white"/>
 </p>
 
-**⚙️ MLOps & Tools**
+### MLOps & Engineering
 
-<p>
-<img src="https://img.shields.io/badge/Docker-285C5A?style=flat-square&logo=docker&logoColor=white"/>
-<img src="https://img.shields.io/badge/MLflow-397C78?style=flat-square&logo=mlflow&logoColor=white"/>
-<img src="https://img.shields.io/badge/DVC-477F78?style=flat-square&logo=dvc&logoColor=white"/>
-<img src="https://img.shields.io/badge/BentoML-63958A?style=flat-square"/>
-<img src="https://img.shields.io/badge/Git-C39A61?style=flat-square&logo=git&logoColor=white"/>
-</p>
-
-**💻 Software Development**
-
-<p>
-<img src="https://img.shields.io/badge/JavaScript-285C5A?style=flat-square&logo=javascript&logoColor=white"/>
-<img src="https://img.shields.io/badge/React-397C78?style=flat-square&logo=react&logoColor=white"/>
-<img src="https://img.shields.io/badge/Node.js-477F78?style=flat-square&logo=nodedotjs&logoColor=white"/>
-<img src="https://img.shields.io/badge/C-63958A?style=flat-square&logo=c&logoColor=white"/>
-<img src="https://img.shields.io/badge/C++-C39A61?style=flat-square&logo=cplusplus&logoColor=white"/>
+<p align="center">
+<img src="https://skillicons.dev/icons?i=docker&theme=dark" alt="Docker logo"/>
+<img src="https://img.shields.io/badge/MLflow-0194E2?style=for-the-badge&logo=mlflow&logoColor=white"/>
+<img src="https://img.shields.io/badge/DVC-945DD6?style=for-the-badge&logo=dvc&logoColor=white"/>
+<img src="https://img.shields.io/badge/BentoML-202020?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/FAISS-397C91?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Milvus-00A1EA?style=for-the-badge"/>
 </p>
 
 ---
 
-## 📈 GitHub Activity
+## 📊 GitHub Activity
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=SameennFatima&show_icons=true&hide_border=true&bg_color=ffffff&title_color=285C5A&icon_color=C39A61&text_color=526B68&rank_icon=github" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=SameennFatima&show_icons=true&hide_border=true&bg_color=0B1020&title_color=70D9E8&icon_color=55E0C0&text_color=C5D0E5&rank_icon=github"/>
 
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SameennFatima&layout=compact&hide_border=true&bg_color=ffffff&title_color=285C5A&text_color=526B68" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SameennFatima&layout=compact&hide_border=true&bg_color=0B1020&title_color=70D9E8&text_color=C5D0E5"/>
 
 <br/><br/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=SameennFatima&bg_color=ffffff&color=285C5A&line=63958A&point=C39A61&area=true&hide_border=true" width="100%"/>
+<img src="https://streak-stats.demolab.com?user=SameennFatima&hide_border=true&background=0B1020&ring=7778E8&fire=55E0C0&currStreakLabel=70D9E8&sideLabels=A9B8D5&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=8997B5"/>
+
+<br/><br/>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=SameennFatima&bg_color=0B1020&color=70D9E8&line=7778E8&point=55E0C0&area=true&hide_border=true" width="100%"/>
 
 </div>
 
 ### 🐍 Watch my contributions get eaten!
 
-<div align="center">
+<p align="center">
+<picture>
+<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SameennFatima/SameennFatima/output/github-snake-dark.svg"/>
+<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SameennFatima/SameennFatima/output/github-snake.svg"/>
+<img src="https://raw.githubusercontent.com/SameennFatima/SameennFatima/output/github-snake.svg" width="100%" alt="Snake animation eating my GitHub contribution graph"/>
+</picture>
+</p>
 
-<img src="https://raw.githubusercontent.com/SameennFatima/SameennFatima/output/github-contribution-grid-snake.svg" alt="Snake animation eating my GitHub contributions" width="100%"/>
-
-</div>
-
-<sub>✦ Statistics and activity graphs are generated by third-party services using public GitHub data. They may occasionally take a moment to load.</sub>
+<sub>✦ GitHub statistics are generated by third-party services using public repository activity and may occasionally take a moment to load.</sub>
 
 ---
 
@@ -204,7 +231,7 @@ Technologies I've worked with and continue to explore.
 
 I believe great projects do more than demonstrate an algorithm — they solve a real problem, follow a clear workflow, and create something people can actually use.
 
-I enjoy learning through experimentation, figuring out how things work, and continuously improving what I build.
+I enjoy learning through experimentation, figuring out how things work, and improving with every project.
 
 ```python
 class Sameen:
@@ -226,26 +253,24 @@ class Sameen:
 
 ## 🤝 Let's Connect
 
-Have an interesting idea, a project to discuss, or just want to connect? I'd love to hear from you!
-
-<div align="center">
-
+<p align="center">
 <a href="https://sameennfatima.github.io/sameenfatima.github.io/">
-<img src="https://img.shields.io/badge/Visit_My_Portfolio-285C5A?style=for-the-badge&logo=googlechrome&logoColor=white"/>
+<img src="https://img.shields.io/badge/Explore_My_Portfolio-24365B?style=for-the-badge&logo=googlechrome&logoColor=55C9E8"/>
 </a>
 <a href="https://www.linkedin.com/in/sameen-fatima-37ab68292">
-<img src="https://img.shields.io/badge/Connect_on_LinkedIn-477F78?style=for-the-badge&logo=linkedin&logoColor=white"/>
+<img src="https://img.shields.io/badge/LinkedIn-24365B?style=for-the-badge&logo=linkedin&logoColor=55C9E8"/>
 </a>
 <a href="mailto:fatimasameen2022@gmail.com">
-<img src="https://img.shields.io/badge/Drop_Me_an_Email-C39A61?style=for-the-badge&logo=gmail&logoColor=white"/>
+<img src="https://img.shields.io/badge/Email-24365B?style=for-the-badge&logo=gmail&logoColor=55E0C0"/>
 </a>
+</p>
 
-<br/><br/>
+<p align="center">
+<strong>Thanks for visiting my corner of GitHub! ✨</strong>
+<br/>
+<em>Keep exploring. Keep building.</em>
+</p>
 
-**Thanks for stopping by!** ✨
-
-*Keep exploring. Keep building.*
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:173F46,45:397C78,100:C8DCCB&height=110&section=footer" width="100%"/>
-
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:080D1F,50:263A66,100:39BEB9&height=120&section=footer" width="100%"/>
 </div>
