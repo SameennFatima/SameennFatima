@@ -2,29 +2,47 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#091525"/>
-      <stop offset="55%" stop-color="#10243B"/>
-      <stop offset="100%" stop-color="#101A32"/>
+      <stop offset="0%" stop-color="#302832"/>
+      <stop offset="55%" stop-color="#403342"/>
+      <stop offset="100%" stop-color="#554452"/>
     </linearGradient>
+
     <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#39C6D6"/>
-      <stop offset="55%" stop-color="#568BFF"/>
-      <stop offset="100%" stop-color="#A78BFA"/>
+      <stop offset="0%" stop-color="#A98298"/>
+      <stop offset="55%" stop-color="#D5B8C8"/>
+      <stop offset="100%" stop-color="#F6EFF2"/>
     </linearGradient>
+
     <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
-      <path d="M32 0H0V32" fill="none" stroke="#8BA7C5" stroke-opacity=".09" stroke-width="1"/>
+      <path d="M32 0H0V32" fill="none" stroke="#F6EFF2" stroke-opacity=".07" stroke-width="1"/>
     </pattern>
+
+    <radialGradient id="glow">
+      <stop offset="0%" stop-color="#A98298" stop-opacity=".2"/>
+      <stop offset="100%" stop-color="#A98298" stop-opacity="0"/>
+    </radialGradient>
   </defs>
+
+  <!-- Background -->
   <rect width="1200" height="300" rx="22" fill="url(#bg)"/>
   <rect width="1200" height="300" rx="22" fill="url(#grid)"/>
-  <circle cx="1000" cy="145" r="112" fill="none" stroke="#39C6D6" stroke-opacity=".22"/>
-  <circle cx="1000" cy="145" r="78" fill="none" stroke="#568BFF" stroke-opacity=".35"/>
-  <circle cx="1000" cy="145" r="42" fill="none" stroke="#A78BFA" stroke-opacity=".5"/>
-  <g stroke="url(#accent)" stroke-width="2" fill="none" opacity=".8">
+
+  <!-- Soft decorative glow -->
+  <circle cx="1000" cy="145" r="170" fill="url(#glow)"/>
+
+  <!-- Circular data network -->
+  <circle cx="1000" cy="145" r="112" fill="none" stroke="#D5B8C8" stroke-opacity=".2"/>
+  <circle cx="1000" cy="145" r="78" fill="none" stroke="#A98298" stroke-opacity=".55"/>
+  <circle cx="1000" cy="145" r="42" fill="none" stroke="#F6EFF2" stroke-opacity=".35"/>
+
+  <!-- Network connections -->
+  <g stroke="url(#accent)" stroke-width="2" fill="none" opacity=".85">
     <path d="M875 75L950 110L1030 60L1110 110L1070 205L960 220L875 75"/>
     <path d="M950 110L960 220M1030 60L1070 205M1110 110L960 220"/>
   </g>
-  <g fill="#62DCE5">
+
+  <!-- Network nodes -->
+  <g fill="#D5B8C8">
     <circle cx="875" cy="75" r="5"/>
     <circle cx="950" cy="110" r="5"/>
     <circle cx="1030" cy="60" r="5"/>
@@ -32,8 +50,42 @@
     <circle cx="1070" cy="205" r="5"/>
     <circle cx="960" cy="220" r="5"/>
   </g>
-  <text x="76" y="108" fill="#8DE5E9" font-family="Arial,sans-serif" font-size="16" letter-spacing="5">DATA SCIENCE  /  APPLIED AI</text>
-  <text x="72" y="175" fill="#F1F6FC" font-family="Arial,sans-serif" font-size="54" font-weight="700">Sameen Fatima</text>
-  <rect x="76" y="204" width="70" height="4" rx="2" fill="url(#accent)"/>
-  <text x="76" y="245" fill="#B6C8DC" font-family="Arial,sans-serif" font-size="18">Turning data into ideas, and ideas into impact.</text>
+
+  <!-- Decorative details -->
+  <circle cx="815" cy="225" r="3" fill="#D5B8C8" opacity=".5"/>
+  <circle cx="1145" cy="55" r="3" fill="#F6EFF2" opacity=".5"/>
+  <circle cx="835" cy="105" r="2" fill="#A98298"/>
+
+  <!-- Heading -->
+  <text x="76" y="92"
+        fill="#D5B8C8"
+        font-family="Arial, Helvetica, sans-serif"
+        font-size="15"
+        font-weight="600"
+        letter-spacing="5">
+    DATA SCIENCE / APPLIED AI
+  </text>
+
+  <!-- Name -->
+  <text x="72" y="177"
+        fill="#F6EFF2"
+        font-family="Arial, Helvetica, sans-serif"
+        font-size="76"
+        font-weight="900"
+        font-style="normal"
+        letter-spacing="-2">
+    Sameen Fatima
+  </text>
+
+  <!-- Accent line -->
+  <rect x="76" y="204" width="82" height="4" rx="2" fill="url(#accent)"/>
+
+  <!-- Tagline -->
+  <text x="76" y="245"
+        fill="#E7D8E1"
+        font-family="Arial, Helvetica, sans-serif"
+        font-size="18"
+        letter-spacing=".3">
+    Turning data into ideas, and ideas into impact.
+  </text>
 </svg>
