@@ -1,0 +1,95 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" role="img" aria-label="Sameen Fatima - Data Science and Applied AI">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#080D1F"/>
+      <stop offset=".55" stop-color="#151C38"/>
+      <stop offset="1" stop-color="#102C3A"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#9B9CFF"/>
+      <stop offset=".55" stop-color="#55C9E8"/>
+      <stop offset="1" stop-color="#55E0C0"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop stop-color="#5D70D8" stop-opacity=".32"/>
+      <stop offset="1" stop-color="#5D70D8" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="38" height="38" patternUnits="userSpaceOnUse">
+      <path d="M38 0H0V38" fill="none" stroke="#A9C7F5" stroke-opacity=".07"/>
+    </pattern>
+    <clipPath id="clip">
+      <rect width="1200" height="340" rx="22"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#clip)">
+    <rect width="1200" height="340" fill="url(#bg)"/>
+    <rect width="1200" height="340" fill="url(#grid)"/>
+    <circle cx="980" cy="165" r="260" fill="url(#glow)"/>
+    <path d="M0 0H1200" stroke="url(#accent)" stroke-width="6"/>
+
+    <rect x="58" y="48" width="220" height="31" rx="15"
+          fill="#9B9CFF" fill-opacity=".12"
+          stroke="#9B9CFF" stroke-opacity=".45"/>
+    <circle cx="76" cy="63" r="4" fill="#55E0C0"/>
+    <text x="91" y="68" fill="#C9D8FF" font-family="Arial,sans-serif"
+          font-size="13" font-weight="600" letter-spacing="1.4">
+      PORTFOLIO / DATA &amp; AI
+    </text>
+
+    <text x="58" y="163" fill="#FFFFFF" font-family="Arial,sans-serif"
+          font-size="67" font-weight="800" letter-spacing="-2">
+      Sameen Fatima
+    </text>
+
+    <rect x="60" y="187" width="100" height="4" rx="2" fill="url(#accent)"/>
+
+    <text x="59" y="237" fill="#C1D2FF" font-family="Arial,sans-serif"
+          font-size="24" font-weight="600">
+      Data Science  <tspan fill="#55E0C0">×</tspan>  Applied AI
+    </text>
+
+    <text x="59" y="275" fill="#AABBD4" font-family="Arial,sans-serif"
+          font-size="18">
+      Turning ideas into practical applications.
+    </text>
+
+    <text x="60" y="316" fill="#7E9BB9" font-family="monospace"
+          font-size="13" letter-spacing="1.5">
+      PYTHON / MACHINE LEARNING / DATA / SOFTWARE
+    </text>
+
+    <!-- Abstract data network -->
+    <circle cx="960" cy="175" r="126" fill="none"
+            stroke="#9B9CFF" stroke-opacity=".23"
+            stroke-width="1.5" stroke-dasharray="4 9"/>
+    <circle cx="960" cy="175" r="91" fill="none"
+            stroke="url(#accent)" stroke-opacity=".65" stroke-width="2"/>
+    <circle cx="960" cy="175" r="55" fill="#111B34"
+            stroke="#55C9E8" stroke-opacity=".5" stroke-width="2"/>
+
+    <path d="M929 199L948 153L965 188L978 168L993 202"
+          fill="none" stroke="url(#accent)" stroke-width="8"
+          stroke-linecap="round" stroke-linejoin="round"/>
+
+    <path d="M960 48V83M960 267V302M833 175H870M1050 175H1087"
+          stroke="#55E0C0" stroke-opacity=".5" stroke-width="2"/>
+
+    <path d="M875 103L917 128L1006 105L1063 137M866 225L919 210L1008 247L1061 215"
+          fill="none" stroke="#8DAEFF" stroke-opacity=".48" stroke-width="2"/>
+
+    <g fill="#55E0C0">
+      <circle cx="875" cy="103" r="5"/>
+      <circle cx="1006" cy="105" r="5"/>
+      <circle cx="1063" cy="137" r="5"/>
+      <circle cx="866" cy="225" r="5"/>
+      <circle cx="1008" cy="247" r="5"/>
+      <circle cx="1061" cy="215" r="5"/>
+    </g>
+
+    <circle cx="1140" cy="42" r="4" fill="#55E0C0"/>
+    <circle cx="1121" cy="42" r="4" fill="#9B9CFF"/>
+    <circle cx="1102" cy="42" r="4" fill="#55C9E8"/>
+  </g>
+</svg>
