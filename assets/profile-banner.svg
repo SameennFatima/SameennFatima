@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" role="img" aria-label="Sameen Fatima, data science and applied AI">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" role="img" aria-label="Sameen Fatima, data science, artificial intelligence and machine learning. Models, pipelines, dashboards, apps.">
 <defs>
   <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
     <stop offset="0" stop-color="#2A1245"/><stop offset=".55" stop-color="#4A2072"/><stop offset="1" stop-color="#7A2D6E"/>
@@ -26,16 +26,16 @@
   <circle cx="1080" cy="320" r="280" fill="url(#rose)"/>
 
   <g stroke="#C9B3FF" stroke-opacity=".45" stroke-width="1.5" fill="none">
-    <path d="M55 90L140 60L225 120L165 190L70 215L55 90L165 190M140 60L165 190L255 250L70 215"/>
-    <path d="M1145 90L1060 60L975 120L1035 190L1130 215L1145 90L1035 190M1060 60L1035 190L945 250L1130 215"/>
+    <path d="M40 80L110 50L180 100L130 170L50 190L40 80L130 170M110 50L130 170L200 230L50 190"/>
+    <path d="M1160 80L1090 50L1020 100L1070 170L1150 190L1160 80L1070 170M1090 50L1070 170L1000 230L1150 190"/>
   </g>
   <g fill="#C9B3FF">
-    <circle cx="55" cy="90" r="6"/><circle cx="225" cy="120" r="5"/><circle cx="70" cy="215" r="7"/>
-    <circle cx="1145" cy="90" r="6"/><circle cx="975" cy="120" r="5"/><circle cx="1130" cy="215" r="7"/>
+    <circle cx="40" cy="80" r="6"/><circle cx="180" cy="100" r="5"/><circle cx="50" cy="190" r="7"/>
+    <circle cx="1160" cy="80" r="6"/><circle cx="1020" cy="100" r="5"/><circle cx="1150" cy="190" r="7"/>
   </g>
   <g fill="#FF7FA5">
-    <circle class="p" cx="140" cy="60" r="8"/><circle class="p d" cx="165" cy="190" r="10"/><circle class="p" cx="255" cy="250" r="5"/>
-    <circle class="p d" cx="1060" cy="60" r="8"/><circle class="p" cx="1035" cy="190" r="10"/><circle class="p d" cx="945" cy="250" r="5"/>
+    <circle class="p" cx="110" cy="50" r="8"/><circle class="p d" cx="130" cy="170" r="10"/><circle class="p" cx="200" cy="230" r="5"/>
+    <circle class="p d" cx="1090" cy="50" r="8"/><circle class="p" cx="1070" cy="170" r="10"/><circle class="p d" cx="1000" cy="230" r="5"/>
   </g>
 
   <path d="M0 300C200 250 380 350 600 310S1000 260 1200 305V360H0Z" fill="#E4527E" opacity=".35"/>
@@ -44,6 +44,12 @@
 
 <text x="600" y="140" font-size="72" font-weight="800" fill="#FFFFFF">Sameen Fatima</text>
 <rect x="540" y="164" width="120" height="5" rx="2.5" fill="url(#line)"/>
-<text x="600" y="213" font-size="27" font-weight="600" fill="#FFB3C9">Data Science ✦ Artificial Intelligence (AI) ✦ Machine Learning</text>
-<text x="600" y="255" font-size="20" fill="#EFE6FA">Turning data into ideas, and ideas into impact.</text>
+<text x="600" y="206" font-size="24" font-weight="600" fill="#FFB3C9">Data Science  •  Artificial Intelligence  •  Machine Learning</text>
+
+<g font-size="19" font-weight="800" letter-spacing="1.5" fill="#FFFFFF">
+  <rect x="283" y="232" width="130" height="46" rx="23" fill="#E4527E"/><text x="348" y="262">MODELS</text>
+  <rect x="431" y="232" width="160" height="46" rx="23" fill="#9B7BE8"/><text x="511" y="262">PIPELINES</text>
+  <rect x="609" y="232" width="176" height="46" rx="23" fill="#C74FA0"/><text x="697" y="262">DASHBOARDS</text>
+  <rect x="803" y="232" width="114" height="46" rx="23" fill="#FFFFFF" fill-opacity=".14" stroke="#FFB3C9" stroke-width="2"/><text x="860" y="262">APPS</text>
+</g>
 </svg>
