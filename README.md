@@ -1,16 +1,20 @@
+
 <p align="center">
   <img src="./assets/profile-banner.svg" width="100%" alt="Sameen Fatima, data science, artificial intelligence and machine learning"/>
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=900&color=E4527E&center=true&vCenter=true&width=700&height=40&lines=I+build+production-ready+AI+systems.;I+build+MLOps+pipelines.;I+build+RAG-powered+chatbots.;I+build+deep+learning+models.;I+build+dashboards+that+turn+raw+numbers+into+clear+answers.;I+build+scalable+data+warehouses." alt="I build production-ready AI systems, MLOps pipelines, RAG-powered chatbots, deep learning models, dashboards and scalable data warehouses"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=2800&pause=900&color=E4527E&center=true&vCenter=true&width=760&height=40&lines=I+build+production-ready+AI+systems.;I+build+MLOps+pipelines.;I+build+RAG-powered+chatbots.;I+build+deep+learning+models.;I+build+dashboards+that+turn+numbers+into+answers.;I+build+scalable+data+warehouses." alt="I build production-ready AI systems, MLOps pipelines, RAG-powered chatbots, deep learning models, dashboards and scalable data warehouses"/>
 </p>
 
 <p align="center">
-  <a href="https://sameennfatima.github.io/sameenfatima.github.io/"><img src="https://img.shields.io/badge/My-Portfolio-E4527E?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
-  <a href="https://github.com/SameennFatima?tab=repositories"><img src="https://img.shields.io/badge/Explore-Projects-5B2A86?style=for-the-badge&logo=github&logoColor=white" alt="Projects"/></a>
-  <a href="https://www.linkedin.com/in/sameen-fatima-37ab68292"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge" alt="LinkedIn"/></a>
-  <img src="https://komarev.com/ghpvc/?username=SameennFatima&style=for-the-badge&color=9B7BE8&label=Profile+Views" alt="Profile views"/>
+  <a href="https://sameennfatima.github.io/"><img src="https://img.shields.io/badge/Portfolio-7B4BB3?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
+  <a href="https://github.com/SameennFatima?tab=repositories"><img src="https://img.shields.io/badge/Projects-7B4BB3?style=for-the-badge&logo=github&logoColor=white" alt="Projects"/></a>
+  <a href="https://www.linkedin.com/in/sameen-fatima-37ab68292"><img src="https://img.shields.io/badge/LinkedIn-7B4BB3?style=for-the-badge" alt="LinkedIn"/></a>
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=SameennFatima&label=Profile%20Views&color=7B4BB3&style=for-the-badge" alt="Profile views"/>
 </p>
 
 <img src="./assets/divider.svg" width="100%" alt=""/>
@@ -51,7 +55,7 @@ I learn best by doing, and I'm now growing into full stack development, building
       <h3>📊 Digital Media Analytics</h3>
       <p><code>NLP</code> <code>XGBoost</code> <code>LSTM</code> <code>Graph Analytics</code></p>
       <p>A decision-support system that tracks four big Pakistani YouTube channels and turns the data into decisions. It combines synthetic data generation, hierarchical data modelling, NLP, machine learning (XGBoost, LSTM, TFT), graph analytics and temporal analysis, across <b>200K data points</b> and <b>56+ features</b>.</p>
-      <a href="https://sameennfatima.github.io/sameenfatima.github.io/"><b>See it on my portfolio ↗</b></a>
+      <a href="https://sameennfatima.github.io/"><b>See it on my portfolio ↗</b></a>
     </td>
   </tr>
   <tr>
@@ -73,7 +77,7 @@ I learn best by doing, and I'm now growing into full stack development, building
       <h3>💬 Sentiment Analysis on Amazon Reviews</h3>
       <p><code>NLP</code> <code>TextBlob</code> <code>NLTK</code> <code>Streamlit</code></p>
       <p>An end-to-end pipeline that labels product reviews as positive, negative or neutral. Reviews are cleaned, classified and packaged as a reusable model, with a Streamlit dashboard for live predictions. About <b>80–85% validation accuracy</b>. Team project of 5 for the Data Mining course.</p>
-      <a href="https://sameennfatima.github.io/sameenfatima.github.io/"><b>See it on my portfolio ↗</b></a>
+      <a href="https://sameennfatima.github.io/"><b>See it on my portfolio ↗</b></a>
     </td>
     <td width="50%" valign="top">
       <h3>🗺️ NED Route Optimizer</h3>
@@ -114,10 +118,6 @@ I learn best by doing, and I'm now growing into full stack development, building
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=SameennFatima&hide_border=true&background=2A1535&ring=E4527E&fire=FF8FB0&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=FF8FB0&sideLabels=C9B3FF&dates=BBA9C8" alt="Contribution streak"/>
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=SameennFatima&bg_color=2A1535&color=FF8FB0&line=9B7BE8&point=ffffff&area=true&hide_border=true" width="100%" alt="Activity graph"/>
 </p>
 
 <h3 align="center">🐍 My contribution snake</h3>
@@ -172,9 +172,9 @@ class Sameen:
 I'm open to all kinds of roles, from AI and machine learning to data science and analytics. Say hi!
 
 <p align="center">
-  <a href="mailto:fatimasameen2022@gmail.com"><img src="https://img.shields.io/badge/Email-E4527E?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-  <a href="https://www.linkedin.com/in/sameen-fatima-37ab68292"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"/></a>
-  <a href="https://sameennfatima.github.io/sameenfatima.github.io/"><img src="https://img.shields.io/badge/Portfolio-5B2A86?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
+  <a href="mailto:fatimasameen2022@gmail.com"><img src="https://img.shields.io/badge/Email-7B4BB3?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+  <a href="https://www.linkedin.com/in/sameen-fatima-37ab68292"><img src="https://img.shields.io/badge/LinkedIn-7B4BB3?style=for-the-badge" alt="LinkedIn"/></a>
+  <a href="https://sameennfatima.github.io/"><img src="https://img.shields.io/badge/Portfolio-7B4BB3?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
 </p>
 
 <p align="center">
